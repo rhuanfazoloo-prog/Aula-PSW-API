@@ -1,0 +1,21 @@
+{
+  "name": "acervo-livros-api",
+  "version": "1.0.0",
+  "description": "API REST em Node.js e Express para gerenciar um acervo de livros em memória.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "api-rest",
+    "livros"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
